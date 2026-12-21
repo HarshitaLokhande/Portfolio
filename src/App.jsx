@@ -1,6 +1,7 @@
 import useTheme from "./hooks/useTheme";
 import Navbar from "./components/Navbar";
 import ThemeToggle from "./components/ThemeToggle";
+import Hero from "./sections/Hero";
 
 export default function App() {
   const { theme, toggleTheme } = useTheme();
@@ -11,9 +12,7 @@ export default function App() {
       <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
 
       <main>
-        <section id="home" className="flex min-h-screen items-center justify-center pt-20">
-          <h1 className="text-5xl font-bold text-blue-500">Hero 🦖</h1>
-        </section>
+        <Hero />
         <section id="about" className="flex min-h-screen items-center justify-center">
           <h2 className="text-4xl font-bold">About</h2>
         </section>
