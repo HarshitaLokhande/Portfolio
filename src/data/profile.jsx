@@ -8,4 +8,5 @@ export const profile = {
     email: "harshitalokhande01@gmail.com",
     github: "https://github.com/HarshitaLokhande",
     linkedin: "https://www.linkedin.com/in/harshita-lokhande-b881b6299",
+    formEndpoint:"https://formspree.io/f/xbgyznay",
 };

@@ -12,16 +12,28 @@ export default function Contact() {
   const handleChange = (e) =>
     setForm({ ...form, [e.target.name]: e.target.value });
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    setStatus("sending");
-    // TODO: connect Formspree or EmailJS here (next step)
-    setTimeout(() => {
-      setStatus("sent");
-      setForm({ name: "", email: "", message: "" });
-    }, 800);
-  };
-
+   const handleSubmit = async (e) => {
+        e.preventDefault();
+        setStatus("sending");
+        try {
+        const res = await fetch(profile.formEndpoint, {
+            method: "POST",
+            headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+            },
+            body: JSON.stringify(form),
+        });
+        if (res.ok) {
+            setStatus("sent");
+            setForm({ name: "", email: "", message: "" });
+        } else {
+            setStatus("error");
+        }
+        } catch {
+        setStatus("error");
+        }
+    };
   return (
     <section id="contact" className="scroll-mt-20 px-6 py-16">
       <motion.div
@@ -108,6 +120,11 @@ export default function Contact() {
               Thanks! Your message has been sent.
             </p>
           )}
+            {status === "error" && (
+                <p className="text-center text-sm text-red-500">
+                Something went wrong. Please try again or email me directly.
+                </p>
+            )}
         </form>
       </motion.div>
     </section>
