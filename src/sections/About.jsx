@@ -27,7 +27,7 @@ export default function About() {
           About Me<span className="text-blue-500">.</span>
         </h2>
 
-        <p className="mt-8 text-justify text-base leading-relaxed text-neutral-600 sm:text-lg dark:text-neutral-400">
+        <p className="mt-8 text-left sm:text-justify text-base leading-relaxed text-neutral-600 sm:text-lg dark:text-neutral-400">
           {renderBold(profile.about)}
           <br />
           If you have a question, project idea, collaboration opportunity, or

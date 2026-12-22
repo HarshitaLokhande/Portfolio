@@ -14,3 +14,8 @@ body {
 .dark body {
   @apply bg-neutral-950 text-neutral-100;
 }
+
+html,
+body {
+  overflow-x: hidden;
+}

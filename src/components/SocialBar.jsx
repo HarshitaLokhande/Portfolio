@@ -10,7 +10,7 @@ const socials = [
 
 export default function SocialBar() {
   return (
-    <aside className="fixed right-6 top-1/2 z-40 hidden -translate-y-1/2 flex-col gap-5 md:flex">
+    <aside className="fixed right-6 top-1/2 z-40 hidden -translate-y-1/2 flex-col gap-5 lg:flex">
       {socials.map(({ label, href, Icon }) => (
         <a
           key={label}
