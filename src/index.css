@@ -7,7 +7,7 @@ html {
 }
 
 body {
-  @apply bg-white text-neutral-900 transition-colors duration-300;
+  @apply bg-neutral-50 text-neutral-900 transition-colors duration-300;
   font-family: "Inter", system-ui, sans-serif;
 }
 

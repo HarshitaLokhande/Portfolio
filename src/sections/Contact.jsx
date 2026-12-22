@@ -58,7 +58,7 @@ export default function Contact() {
 
         <form
           onSubmit={handleSubmit}
-          className="mt-10 space-y-5 rounded-2xl border border-neutral-200 bg-neutral-50 p-6 text-left sm:p-8 dark:border-neutral-800 dark:bg-neutral-900/50"
+          className="mt-10 space-y-5 rounded-2xl border border-neutral-200 bg-white p-6 text-left sm:p-8 dark:border-neutral-800 dark:bg-neutral-900/50"
         >
           <div>
             <label htmlFor="name" className="mb-2 block text-sm font-medium">
