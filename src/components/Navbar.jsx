@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { FiMenu, FiX } from "react-icons/fi";
+import { motion } from "framer-motion";
 
 const links = [
   { label: "About", href: "#about" },
@@ -33,13 +34,15 @@ export default function Navbar() {
           </ul>
         </div>
 
-        <a
+        <motion.a
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.95 }}
           href="/cv.pdf"
           download
-          className="hidden rounded-full bg-black px-5 py-2.5 text-sm font-semibold text-white transition hover:opacity-80 md:block dark:bg-white dark:text-black"
+          className="hidden rounded-full bg-black px-5 py-2.5 text-sm font-semibold text-white md:block dark:bg-white dark:text-black"
         >
           Download CV
-        </a>
+        </motion.a>
 
         <button
           onClick={() => setOpen(!open)}

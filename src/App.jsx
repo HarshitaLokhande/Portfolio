@@ -8,6 +8,7 @@ import Toolbox from "./sections/Toolbox";
 import Contact from "./sections/Contact";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
+import ScrollProgress from "./components/ScrollProgress";
 import { profile } from "./data/profile";
 
 export default function App() {
@@ -15,6 +16,7 @@ export default function App() {
 
   return (
     <>
+      <ScrollProgress />
       <Navbar />
       <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
       <SocialBar />

@@ -107,13 +107,15 @@ export default function Contact() {
             />
           </div>
 
-          <button
+          <motion.button
+            whileHover={{ scale: 1.02 }}
+            whileTap={{ scale: 0.98 }}
             type="submit"
             disabled={status === "sending"}
-            className="w-full rounded-xl bg-black py-3 font-semibold text-white transition hover:opacity-80 disabled:opacity-60 dark:bg-white dark:text-black"
+            className="w-full rounded-xl bg-black py-3 font-semibold text-white disabled:opacity-60 dark:bg-white dark:text-black"
           >
             {status === "sending" ? "Sending..." : "Send Message"}
-          </button>
+          </motion.button>
 
           {status === "sent" && (
             <p className="text-center text-sm text-green-600">
