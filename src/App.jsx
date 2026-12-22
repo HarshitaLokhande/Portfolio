@@ -14,6 +14,7 @@ import { profile } from "./data/profile";
 
 export default function App() {
   const { theme, toggleTheme } = useTheme();
+ 
 
   return (
     <>
