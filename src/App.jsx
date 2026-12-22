@@ -9,6 +9,7 @@ import Contact from "./sections/Contact";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 import ScrollProgress from "./components/ScrollProgress";
+import Background3D from "./components/Background3D";
 import { profile } from "./data/profile";
 
 export default function App() {
@@ -16,6 +17,7 @@ export default function App() {
 
   return (
     <>
+      <Background3D />
       <ScrollProgress />
       <Navbar />
       <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
