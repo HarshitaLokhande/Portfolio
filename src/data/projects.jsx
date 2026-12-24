@@ -5,7 +5,7 @@ export const projects = [
       "Intelligent Placement Cell Management Platform: a role-aware MERN application that carries a campus placement drive from announcement through eligibility checks, applications, interview queues and offers, with a full audit trail.",
     tech: ["React", "Node.js", "Express", "MongoDB", "Socket.IO", "Tailwind CSS", "Jest"],
     github: "https://github.com/HarshitaLokhande/PCMS",
-    live: "https://pcms-ruddy.vercel.app",
+    live: "",
     image: "/projects/pcms.png",
     deepDive: {
       heading: "PCMS: Intelligent Placement Cell Management Platform",

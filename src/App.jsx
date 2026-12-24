@@ -45,7 +45,7 @@ export default function App() {
             <MdEmail size={22} />
           </a>
         </div>
-        © 2026 Harshita Lokhande. All rights reserved.
+        © 2027 Harshita Lokhande. All rights reserved.
       </footer>
     </>
   );
