@@ -10,6 +10,7 @@ import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 import ScrollProgress from "./components/ScrollProgress";
 import Background3D from "./components/Background3D";
+import Projects from "./sections/Projects";
 import { profile } from "./data/profile";
 
 export default function App() {
@@ -28,12 +29,7 @@ export default function App() {
         <Hero />
         <About />
         <Toolbox />
-        <section
-          id="projects"
-          className="flex min-h-[40vh] scroll-mt-20 items-center justify-center px-6 py-16"
-        >
-          <h2 className="text-4xl font-bold">Projects</h2>
-        </section>
+        <Projects />
         <Contact />
       </main>
 
